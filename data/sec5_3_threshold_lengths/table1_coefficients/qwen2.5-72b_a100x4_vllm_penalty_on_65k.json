@@ -1,0 +1,16 @@
+[
+ {
+  "engine": "vllm",
+  "config": "cr72_on",
+  "target": 65536,
+  "completion_tokens": 65536,
+  "n_chunks": 65536,
+  "finish_reason": "length",
+  "ok_exact_length": true,
+  "ttft_s": 0.15634541492909193,
+  "decode_s": 2188.2921354258433,
+  "tpot_s": 0.033391197610831515,
+  "decode_tok_per_s": 29.948012397004224,
+  "error": null
+ }
+]

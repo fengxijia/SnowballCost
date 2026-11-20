@@ -1,0 +1,16 @@
+[
+ {
+  "engine": "vllm",
+  "config": "single_request_sweep",
+  "target": 65536,
+  "completion_tokens": 65536,
+  "n_chunks": 51929,
+  "finish_reason": "length",
+  "ok_exact_length": true,
+  "ttft_s": 0.15221457098959945,
+  "decode_s": 397.275101768013,
+  "tpot_s": 0.006062029476890409,
+  "decode_tok_per_s": 164.96125659107847,
+  "error": null
+ }
+]

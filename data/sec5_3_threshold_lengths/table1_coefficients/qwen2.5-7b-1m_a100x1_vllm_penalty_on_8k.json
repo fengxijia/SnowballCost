@@ -1,0 +1,16 @@
+[
+ {
+  "engine": "vllm",
+  "config": "a7_on",
+  "target": 8192,
+  "completion_tokens": 8192,
+  "n_chunks": 7987,
+  "finish_reason": "length",
+  "ok_exact_length": true,
+  "ttft_s": 0.15143624925985932,
+  "decode_s": 95.21194058284163,
+  "tpot_s": 0.011623970282363769,
+  "decode_tok_per_s": 86.02912565229364,
+  "error": null
+ }
+]

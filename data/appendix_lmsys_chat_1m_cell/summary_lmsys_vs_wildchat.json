@@ -1,0 +1,377 @@
+{
+ "_meta": {
+  "sweep_dir": "<path>/poisson_slo_20260917_175905",
+  "purpose": "Poisson counterpart to the paper's Table 4 (tab:slo_single), which currently reports per-class SLO attainment at a saturating burst cell. Under burst, 1,000 requests are released at t=0, so TTFT measures queueing behind the batch and every class misses its budget regardless of elephants. These cells hold the serving config fixed and change only the arrival process.",
+  "slo_definition": "normal: TTFT <= 2s AND E2E <= 60s; elephant: TTFT <= 2s alone (long by construction). Same budgets as the paper. Component pass rates are reported separately so it is visible which bound binds.",
+  "criteria_source": "blocking_regime / kv95_onset_s / ttft_takeoff_s / preemption are imported from <path>/analyze_poisson_rate_sweep.py, not reimplemented, so this JSON and poisson_rate_sweep.json use identical definitions.",
+  "kv_capacity_tokens": null,
+  "kv_capacity_source": null,
+  "max_num_seqs": 1024,
+  "dataset_csv": "<path>/lengths_lmsys_chat1m_tokens.csv (same CSV the paper's other LMSYS ablations sampled from)"
+ },
+ "cells": [
+  {
+   "p_ele": 0.01,
+   "cell_dir": "p0.01",
+   "duration_s": 900.0,
+   "status": "complete",
+   "n_normal": 892,
+   "n_elephant": 9,
+   "normal": {
+    "n": 892,
+    "ttft_p50": 0.115,
+    "ttft_p99": 0.283,
+    "ttft_max": 6.008,
+    "e2e_p50": 5.35,
+    "e2e_p99": 17.01,
+    "e2e_max": 17.21,
+    "slo": {
+     "n": 892,
+     "budget": "TTFT <= 2s AND E2E <= 60s",
+     "meet_slo_frac": 0.9944,
+     "ttft_pass_frac": 0.9944,
+     "n_incomplete_rows": 0,
+     "e2e_pass_frac": 1.0,
+     "binding_bound": "ttft"
+    }
+   },
+   "elephant": {
+    "n": 9,
+    "ttft_p50": 0.114,
+    "ttft_p99": 0.195,
+    "ttft_max": 0.198,
+    "e2e_p50": 5349.89,
+    "e2e_p99": 5418.46,
+    "e2e_max": 5418.57,
+    "percentile_caveat": "n=9 \u2014 too few for percentiles; quote ttft_max / e2e_max",
+    "slo": {
+     "n": 9,
+     "budget": "TTFT <= 2s",
+     "meet_slo_frac": 1.0,
+     "ttft_pass_frac": 1.0,
+     "n_incomplete_rows": 0,
+     "e2e_pass_frac": 0.0,
+     "n_finished_within_normal_e2e_budget": 0,
+     "note": "meet_slo_frac=1.0 is the TTFT-only budget the paper defines for elephants. Under the normal E2E budget (60s) 0 of 9 elephants qualify. A table cell reading 0% for elephants is using the E2E rule, or is asking whether the max meets the budget, not the TTFT-only rule."
+    }
+   },
+   "client_inflight_peak": 27,
+   "resident_eleph_peak": 9,
+   "normal_arrivals_in_window": 892,
+   "normal_completions_in_window": 881,
+   "completion_rate_vs_arrival": 0.9877,
+   "kv_peak": 0.787,
+   "waiting_peak": 0,
+   "running_peak": 27,
+   "blocking_regime": "none",
+   "blocking_detail": {
+    "waiting_pos_frac": 0.0,
+    "f_kv_when_waiting": null,
+    "f_cap_when_waiting": null,
+    "max_num_seqs": 1024,
+    "running_peak_vs_cap": "27/1024",
+    "client_backpressure": false
+   },
+   "kv95_onset_s": null,
+   "ttft_takeoff_s": null,
+   "ttft_timeline": [
+    {
+     "t_bin_s": 0,
+     "n_normal": 53,
+     "ttft_p50": 0.078,
+     "ttft_p99": 5.974,
+     "kv_max": 0.0025,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 60,
+     "n_normal": 52,
+     "ttft_p50": 0.073,
+     "ttft_p99": 0.106,
+     "kv_max": 0.0024,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 120,
+     "n_normal": 67,
+     "ttft_p50": 0.077,
+     "ttft_p99": 0.127,
+     "kv_max": 0.0026,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 180,
+     "n_normal": 68,
+     "ttft_p50": 0.084,
+     "ttft_p99": 0.147,
+     "kv_max": 0.0066,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 240,
+     "n_normal": 50,
+     "ttft_p50": 0.092,
+     "ttft_p99": 0.153,
+     "kv_max": 0.0114,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 300,
+     "n_normal": 62,
+     "ttft_p50": 0.098,
+     "ttft_p99": 0.171,
+     "kv_max": 0.0144,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 360,
+     "n_normal": 66,
+     "ttft_p50": 0.103,
+     "ttft_p99": 0.169,
+     "kv_max": 0.0221,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 420,
+     "n_normal": 48,
+     "ttft_p50": 0.106,
+     "ttft_p99": 0.215,
+     "kv_max": 0.0315,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 480,
+     "n_normal": 52,
+     "ttft_p50": 0.116,
+     "ttft_p99": 0.222,
+     "kv_max": 0.0408,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 540,
+     "n_normal": 70,
+     "ttft_p50": 0.133,
+     "ttft_p99": 0.226,
+     "kv_max": 0.054,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 600,
+     "n_normal": 59,
+     "ttft_p50": 0.133,
+     "ttft_p99": 0.194,
+     "kv_max": 0.0651,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 660,
+     "n_normal": 69,
+     "ttft_p50": 0.148,
+     "ttft_p99": 0.289,
+     "kv_max": 0.0796,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 720,
+     "n_normal": 49,
+     "ttft_p50": 0.144,
+     "ttft_p99": 0.238,
+     "kv_max": 0.093,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 780,
+     "n_normal": 69,
+     "ttft_p50": 0.16,
+     "ttft_p99": 0.247,
+     "kv_max": 0.1051,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 840,
+     "n_normal": 58,
+     "ttft_p50": 0.164,
+     "ttft_p99": 0.248,
+     "kv_max": 0.1176,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 900,
+     "n_normal": 0,
+     "ttft_p50": null,
+     "ttft_p99": null,
+     "kv_max": 0.1303,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 960,
+     "n_normal": 0,
+     "ttft_p50": null,
+     "ttft_p99": null,
+     "kv_max": 0.1452,
+     "waiting_max": 0
+    },
+    {
+     "t_bin_s": 1020,
+     "n_normal": 0,
+     "ttft_p50": null,
+     "ttft_p99": null,
+     "kv_max": 0.1598,
+     "waiting_max": 0
+    }
+   ],
+   "normal_stall_victims": {
+    "n": 0,
+    "criterion": "per-token decode > 5x cell median (23.7 ms/tok), normals with >= 20 tokens (844 eligible)"
+   },
+   "preemption_events": 0,
+   "preemption_basis": "measured by the cell's own kv probe: 11700 samples at 0.5 s covering the full cell from t=0, counter 0 -> 0"
+  }
+ ],
+ "wildchat_reference": {
+  "p_ele": 0.01,
+  "cell_dir": "p0.01",
+  "duration_s": 900.0,
+  "status": "complete",
+  "n_normal": 892,
+  "n_elephant": 9,
+  "normal": {
+   "n": 892,
+   "ttft_p50": 0.122,
+   "ttft_p99": 0.213,
+   "ttft_max": 0.679,
+   "e2e_p50": 11.75,
+   "e2e_p99": 20.43,
+   "e2e_max": 20.91,
+   "slo": {
+    "n": 892,
+    "budget": "TTFT <= 2s AND E2E <= 60s",
+    "meet_slo_frac": 1.0,
+    "ttft_pass_frac": 1.0,
+    "n_incomplete_rows": 0,
+    "e2e_pass_frac": 1.0,
+    "binding_bound": "both_equal"
+   }
+  },
+  "elephant": {
+   "n": 9,
+   "ttft_p50": 0.117,
+   "ttft_p99": 0.157,
+   "ttft_max": 0.158,
+   "e2e_p50": 8541.27,
+   "e2e_p99": 8769.55,
+   "e2e_max": 8770.43,
+   "percentile_caveat": "n=9 \u2014 too few for percentiles; quote ttft_max / e2e_max",
+   "slo": {
+    "n": 9,
+    "budget": "TTFT <= 2s",
+    "meet_slo_frac": 1.0,
+    "ttft_pass_frac": 1.0,
+    "n_incomplete_rows": 0,
+    "e2e_pass_frac": 0.0,
+    "n_finished_within_normal_e2e_budget": 0,
+    "note": "meet_slo_frac=1.0 is the TTFT-only budget the paper defines for elephants. Under the normal E2E budget (60s) 0 of 9 elephants qualify. A table cell reading 0% for elephants is using the E2E rule, or is asking whether the max meets the budget, not the TTFT-only rule."
+   }
+  },
+  "client_inflight_peak": 34,
+  "resident_eleph_peak": 9,
+  "normal_arrivals_in_window": 892,
+  "normal_completions_in_window": 876,
+  "completion_rate_vs_arrival": 0.9821,
+  "kv_peak": 0.8499,
+  "waiting_peak": 0,
+  "running_peak": 33,
+  "blocking_regime": "none",
+  "blocking_detail": {
+   "waiting_pos_frac": 0.0,
+   "f_kv_when_waiting": null,
+   "f_cap_when_waiting": null,
+   "max_num_seqs": 1024,
+   "running_peak_vs_cap": "33/1024",
+   "client_backpressure": false
+  },
+  "kv95_onset_s": null,
+  "ttft_takeoff_s": null,
+  "normal_stall_victims": {
+   "n": 0,
+   "criterion": "per-token decode > 5x cell median (26.4 ms/tok), normals with >= 20 tokens (880 eligible)"
+  },
+  "preemption_events": 0,
+  "preemption_basis": "measured by the cell's own kv probe: 17988 samples at 0.5 s covering the full cell from t=0, counter 0 -> 0",
+  "source": "<path>/poisson_slo.json"
+ },
+ "lmsys_vs_wildchat": {
+  "normal_ttft_p50": {
+   "lmsys_chat1m": 0.115,
+   "wildchat": 0.122
+  },
+  "normal_ttft_p99": {
+   "lmsys_chat1m": 0.283,
+   "wildchat": 0.213
+  },
+  "normal_e2e_p50": {
+   "lmsys_chat1m": 5.35,
+   "wildchat": 11.75
+  },
+  "normal_e2e_p99": {
+   "lmsys_chat1m": 17.01,
+   "wildchat": 20.43
+  },
+  "normal_meet_slo_frac": {
+   "lmsys_chat1m": 0.9944,
+   "wildchat": 1.0
+  },
+  "normal_ttft_pass_frac": {
+   "lmsys_chat1m": 0.9944,
+   "wildchat": 1.0
+  },
+  "normal_e2e_pass_frac": {
+   "lmsys_chat1m": 1.0,
+   "wildchat": 1.0
+  },
+  "elephant_n": {
+   "lmsys_chat1m": 9,
+   "wildchat": 9
+  },
+  "elephant_ttft_p50": {
+   "lmsys_chat1m": 0.114,
+   "wildchat": 0.117
+  },
+  "elephant_e2e_max": {
+   "lmsys_chat1m": 5418.57,
+   "wildchat": 8770.43
+  },
+  "elephant_meet_slo_frac": {
+   "lmsys_chat1m": 1.0,
+   "wildchat": 1.0
+  },
+  "kv_peak": {
+   "lmsys_chat1m": 0.787,
+   "wildchat": 0.8499
+  },
+  "running_peak": {
+   "lmsys_chat1m": 27,
+   "wildchat": 33
+  },
+  "waiting_peak": {
+   "lmsys_chat1m": 0,
+   "wildchat": 0
+  },
+  "blocking_regime": {
+   "lmsys_chat1m": "none",
+   "wildchat": "none"
+  },
+  "preemption_events": {
+   "lmsys_chat1m": 0,
+   "wildchat": 0
+  },
+  "n_normal": {
+   "lmsys_chat1m": 892,
+   "wildchat": 892
+  },
+  "n_elephant": {
+   "lmsys_chat1m": 9,
+   "wildchat": 9
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# Lengths CSVs used by src/client_loadgen.py --workload-mix.
+# Build them with src/dataset_adapters (see README.md). Paths are relative to the
+# repository root; override the file location with SNOWBALLCOST_DATASETS_YAML.
+datasets:
+  wildchat:
+    csv: dataset/lengths_wildchat_tokens.csv
+    notes: allenai/WildChat-1M, last user turn and last assistant turn per conversation.
+  lmsys_chat1m:
+    csv: dataset/lengths_lmsys_chat1m_tokens.csv
+    notes: lmsys/lmsys-chat-1m (gated), same flattening.

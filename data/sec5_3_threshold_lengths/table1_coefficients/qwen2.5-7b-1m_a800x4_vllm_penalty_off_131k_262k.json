@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "fit_2pt": {
+   "c": 0.00570745245493498,
+   "d": 5.623645539884091e-09,
+   "eta_kv": 0.6373090150475362
+  },
+  "comparison": {
+   "paper_vllm_default_penalty_2pt": {
+    "c": 0.0059230540634036466,
+    "d": 1.4954623686296702e-08
+   },
+   "paper_sglang_2pt": {
+    "c": 0.00567,
+    "d": 5.06e-09
+   },
+   "d_ratio_vllm_over_sglang_penalty_on": 2.95545922654085,
+   "d_ratio_matched_sampling": 1.111392399186579
+  },
+  "a100x1_matched_sampling_fit_65K_131K": {
+   "c": 0.011077117919921874,
+   "d": 2.1641608327627193e-08,
+   "d_over_4": 5.410402081906798e-09,
+   "c_over_4": 0.0027692794799804685
+  }
+ },
+ "points": [
+  {
+   "engine": "vllm",
+   "config": "v011_flash_attn",
+   "target": 131072,
+   "completion_tokens": 131072,
+   "n_chunks": 112188,
+   "finish_reason": "length",
+   "ok_exact_length": true,
+   "ttft_s": 0.1603330262005329,
+   "decode_s": 844.7007028856315,
+   "tpot_s": 0.00644460409156588,
+   "decode_tok_per_s": 155.16856982862768,
+   "error": null
+  },
+  {
+   "engine": "vllm",
+   "config": "v011_flash_attn",
+   "target": 262144,
+   "completion_tokens": 262144,
+   "n_chunks": 243260,
+   "finish_reason": "length",
+   "ok_exact_length": true,
+   "ttft_s": 0.039321526885032654,
+   "decode_s": 1882.6283951960504,
+   "tpot_s": 0.007181684787295676,
+   "decode_tok_per_s": 139.24309261929588,
+   "error": null
+  }
+ ]
+}

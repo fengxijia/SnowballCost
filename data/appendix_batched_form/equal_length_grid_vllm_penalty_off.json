@@ -1,0 +1,272 @@
+[
+ {
+  "engine": "vllm",
+  "L_out": 2048,
+  "batch": 1,
+  "wall_s": 11.686,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 1,
+  "errors": 0,
+  "total_tokens": 2048,
+  "exact": true,
+  "tok_per_s": 175.3,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 2048,
+  "batch": 4,
+  "wall_s": 11.857,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 4,
+  "errors": 0,
+  "total_tokens": 8192,
+  "exact": true,
+  "tok_per_s": 690.9,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 2048,
+  "batch": 8,
+  "wall_s": 12.707,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 8,
+  "errors": 0,
+  "total_tokens": 16384,
+  "exact": true,
+  "tok_per_s": 1289.4,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 2048,
+  "batch": 16,
+  "wall_s": 12.94,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 16,
+  "errors": 0,
+  "total_tokens": 32768,
+  "exact": true,
+  "tok_per_s": 2532.2,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 2048,
+  "batch": 32,
+  "wall_s": 14.571,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 32,
+  "errors": 0,
+  "total_tokens": 65536,
+  "exact": true,
+  "tok_per_s": 4497.7,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 2048,
+  "batch": 64,
+  "wall_s": 17.76,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 64,
+  "errors": 0,
+  "total_tokens": 131072,
+  "exact": true,
+  "tok_per_s": 7380.4,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 8192,
+  "batch": 1,
+  "wall_s": 46.794,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 1,
+  "errors": 0,
+  "total_tokens": 8192,
+  "exact": true,
+  "tok_per_s": 175.1,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 8192,
+  "batch": 4,
+  "wall_s": 48.557,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 4,
+  "errors": 0,
+  "total_tokens": 32768,
+  "exact": true,
+  "tok_per_s": 674.8,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 8192,
+  "batch": 8,
+  "wall_s": 52.546,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 8,
+  "errors": 0,
+  "total_tokens": 65536,
+  "exact": true,
+  "tok_per_s": 1247.2,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 8192,
+  "batch": 16,
+  "wall_s": 54.572,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 16,
+  "errors": 0,
+  "total_tokens": 131072,
+  "exact": true,
+  "tok_per_s": 2401.8,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 8192,
+  "batch": 32,
+  "wall_s": 63.189,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 32,
+  "errors": 0,
+  "total_tokens": 262144,
+  "exact": true,
+  "tok_per_s": 4148.5,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 8192,
+  "batch": 64,
+  "wall_s": 81.431,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 64,
+  "errors": 0,
+  "total_tokens": 524288,
+  "exact": true,
+  "tok_per_s": 6438.4,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 32768,
+  "batch": 1,
+  "wall_s": 191.504,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 1,
+  "errors": 0,
+  "total_tokens": 32768,
+  "exact": true,
+  "tok_per_s": 171.1,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 32768,
+  "batch": 4,
+  "wall_s": 209.79,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 4,
+  "errors": 0,
+  "total_tokens": 131072,
+  "exact": true,
+  "tok_per_s": 624.8,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 32768,
+  "batch": 8,
+  "wall_s": 237.685,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 8,
+  "errors": 0,
+  "total_tokens": 262144,
+  "exact": true,
+  "tok_per_s": 1102.9,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 32768,
+  "batch": 16,
+  "wall_s": 272.509,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 16,
+  "errors": 0,
+  "total_tokens": 524288,
+  "exact": true,
+  "tok_per_s": 1923.9,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 32768,
+  "batch": 32,
+  "wall_s": 364.87,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 32,
+  "errors": 0,
+  "total_tokens": 1048576,
+  "exact": true,
+  "tok_per_s": 2873.8,
+  "rep": 0
+ },
+ {
+  "engine": "vllm",
+  "L_out": 32768,
+  "batch": 64,
+  "wall_s": 545.884,
+  "extra_body": {
+   "repetition_penalty": 1.0
+  },
+  "completed": 64,
+  "errors": 0,
+  "total_tokens": 2097152,
+  "exact": true,
+  "tok_per_s": 3841.8,
+  "rep": 0
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "_meta": {
+  "a100_7b1m": {
+   "fit_script": "<path>/fit_cost_model.py (with intercept)",
+   "fit": {
+    "T0": 0.08,
+    "c": 0.011028,
+    "d": 2.176e-08,
+    "L_star": 506812,
+    "r2": 1.0,
+    "n": 6
+   },
+   "same_session_on_vs_off_8K_s": [
+    95.21,
+    91.96
+   ],
+   "preemptions": 0,
+   "eta_kv": 0.659
+  },
+  "a800x4_7b1m": {
+   "points": "short-length profile run off 512-4096 (5) + penalty-off batched grid B=1 2K/8K/32K + penalty-off long-length run 131K/262K, all vLLM 0.11.0 4xA800 TP=4 penalty 1.0, 2026-09-20",
+   "fit": {
+    "T0": -0.15,
+    "c": 0.0057009,
+    "d": 5.653e-09,
+    "L_star": 1008550,
+    "r2": 0.999999,
+    "n": 11
+   },
+   "eta_kv": 0.634
+  },
+  "two_term_break_length": {
+   "a_over_G_plus_b": {
+    "a": 0.007103,
+    "b": 0.003925
+   },
+   "cw_over_d_K": {
+    "G1": 326,
+    "G4": 314
+   },
+   "covh_over_d_K": {
+    "G1": 180,
+    "G4": 694
+   }
+  },
+  "a100x4_72b": {
+   "ladder": "paper TP=4 ladder: 500,1500,2500,3500,4500,13107,39321,65536,91750,117964",
+   "fit": {
+    "T0": -0.64,
+    "c": 0.030081,
+    "d": 3.108e-08,
+    "L_star": 967883,
+    "r2": 1.0,
+    "n": 10
+   },
+   "same_session_penalty_on_65536_s": 2188.3,
+   "paper_a800x4_penalty_on_65536_s": 2168.3,
+   "matched_sampling_65536_s": 2105.3,
+   "eta_kv": 0.659,
+   "preemptions": 0
+  }
+ }
+}

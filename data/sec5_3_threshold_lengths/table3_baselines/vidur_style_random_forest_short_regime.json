@@ -1,0 +1,258 @@
+{
+ "_meta": {
+  "rf": "same estimator as <path>/baselines.py (RandomForestRegressor n=200, bootstrap=False; feature = context length; target = finite-difference per-step time; total = sum of predicted step times)",
+  "note": "'on' = default sampling (repetition_penalty 1.05, matches the held-out sweep); 'off' = penalty 1.0 pass, for reference"
+ },
+ "results": {
+  "on": {
+   "train_lengths": [
+    512,
+    1024,
+    2048,
+    3072,
+    4096
+   ],
+   "step_time_samples_s": [
+    0.005923499512391572,
+    0.005950456014943484,
+    0.00592828644448673,
+    0.005979661737001152,
+    0.00600735366333538
+   ],
+   "pred": {
+    "65536": {
+     "meas_s": 450.512,
+     "pred_s": 393.5,
+     "err_pct": -12.7
+    },
+    "524288": {
+     "meas_s": 7352.819893860724,
+     "pred_s": 3149.4,
+     "err_pct": -57.2
+    },
+    "786432": {
+     "meas_s": 14734.67395822471,
+     "pred_s": 4724.2,
+     "err_pct": -67.9
+    },
+    "1000000": {
+     "meas_s": 22311.489437027834,
+     "pred_s": 6007.2,
+     "err_pct": -73.1
+    }
+   }
+  },
+  "off": {
+   "train_lengths": [
+    512,
+    1024,
+    2048,
+    3072,
+    4096
+   ],
+   "step_time_samples_s": [
+    0.005717848003769177,
+    0.005688150339665299,
+    0.005714026553960139,
+    0.005799947211926337,
+    0.005640712710828666
+   ],
+   "pred": {
+    "65536": {
+     "meas_s": 450.512,
+     "pred_s": 370.0,
+     "err_pct": -17.9
+    },
+    "524288": {
+     "meas_s": 7352.819893860724,
+     "pred_s": 2957.7,
+     "err_pct": -59.8
+    },
+    "786432": {
+     "meas_s": 14734.67395822471,
+     "pred_s": 4436.3,
+     "err_pct": -69.9
+    },
+    "1000000": {
+     "meas_s": 22311.489437027834,
+     "pred_s": 5641.0,
+     "err_pct": -74.7
+    }
+   }
+  }
+ },
+ "raw_points": {
+  "on": [
+   {
+    "engine": "vllm",
+    "config": "v011_penalty_on",
+    "target": 512,
+    "completion_tokens": 512,
+    "n_chunks": 512,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.16138694481924176,
+    "decode_s": 3.032831750344485,
+    "tpot_s": 0.005935091487953983,
+    "decode_tok_per_s": 168.48939936808495,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_penalty_on",
+    "target": 1024,
+    "completion_tokens": 1024,
+    "n_chunks": 1024,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.037156117148697376,
+    "decode_s": 6.079465229995549,
+    "tpot_s": 0.005942781260992716,
+    "decode_tok_per_s": 168.27137935629727,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_penalty_on",
+    "target": 2048,
+    "completion_tokens": 2048,
+    "n_chunks": 2026,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.0360584557056427,
+    "decode_s": 12.15003054914996,
+    "tpot_s": 0.005935530312237401,
+    "decode_tok_per_s": 168.47694264795177,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_penalty_on",
+    "target": 3072,
+    "completion_tokens": 3072,
+    "n_chunks": 3017,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.037102476228028536,
+    "decode_s": 18.27320416783914,
+    "tpot_s": 0.005950245577283992,
+    "decode_tok_per_s": 168.06029045551648,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_penalty_on",
+    "target": 4096,
+    "completion_tokens": 4096,
+    "n_chunks": 4008,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.04010770469903946,
+    "decode_s": 24.42473431909457,
+    "tpot_s": 0.005964526085248979,
+    "decode_tok_per_s": 167.65791375665628,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_penalty_on",
+    "target": 8192,
+    "completion_tokens": 8192,
+    "n_chunks": 7972,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.04093656502664089,
+    "decode_s": 49.28695986000821,
+    "tpot_s": 0.00601720911488319,
+    "decode_tok_per_s": 166.190002858063,
+    "error": null
+   }
+  ],
+  "off": [
+   {
+    "engine": "vllm",
+    "config": "v011_matched_sampling",
+    "target": 512,
+    "completion_tokens": 512,
+    "n_chunks": 512,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.16195346089079976,
+    "decode_s": 2.9275381779298186,
+    "tpot_s": 0.00572903753019534,
+    "decode_tok_per_s": 174.54938892081296,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_matched_sampling",
+    "target": 1024,
+    "completion_tokens": 1024,
+    "n_chunks": 912,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.03663402236998081,
+    "decode_s": 5.839871151838452,
+    "tpot_s": 0.005708573950966228,
+    "decode_tok_per_s": 175.1750977721399,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_matched_sampling",
+    "target": 2048,
+    "completion_tokens": 2048,
+    "n_chunks": 1476,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.036333790980279446,
+    "decode_s": 11.691034343093634,
+    "tpot_s": 0.0057113015843154044,
+    "decode_tok_per_s": 175.0914367306812,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_matched_sampling",
+    "target": 3072,
+    "completion_tokens": 3072,
+    "n_chunks": 2158,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.03737998707219958,
+    "decode_s": 17.630180288106203,
+    "tpot_s": 0.0057408597486506684,
+    "decode_tok_per_s": 174.18993735825717,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_matched_sampling",
+    "target": 4096,
+    "completion_tokens": 4096,
+    "n_chunks": 2840,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.032771660946309566,
+    "decode_s": 23.406270103994757,
+    "tpot_s": 0.005715816875212395,
+    "decode_tok_per_s": 174.95312075806152,
+    "error": null
+   },
+   {
+    "engine": "vllm",
+    "config": "v011_matched_sampling",
+    "target": 8192,
+    "completion_tokens": 8192,
+    "n_chunks": 5572,
+    "finish_reason": "length",
+    "ok_exact_length": true,
+    "ttft_s": 0.04248602595180273,
+    "decode_s": 46.96407651109621,
+    "tpot_s": 0.005733619400695423,
+    "decode_tok_per_s": 174.40990238708753,
+    "error": null
+   }
+  ]
+ }
+}

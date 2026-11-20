@@ -1,0 +1,342 @@
+{
+ "inference_time": "ttft_s + decode (elephants, output_len>5000)",
+ "single_csv": "<path>/single_user_vllm_495f39366efef23836d0cfae4fbe635880d2be31_20260504_003300.csv",
+ "curves": {
+  "p_ele=0.001": [
+   {
+    "eta": 0.1,
+    "n": 2,
+    "med_len": 13072.0,
+    "med_it": 328.9168187780306,
+    "single_it": 404.2087457261451,
+    "ratio": 0.8137300893555494,
+    "single_it_basis": "interpolated_across_baseline_gap",
+    "ele_kv_share": 0.0206,
+    "kv_peak_measured": 0.2391,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l0.100_no512_20260730-103341.ndjson"
+   },
+   {
+    "eta": 0.2,
+    "n": 2,
+    "med_len": 26143.5,
+    "med_it": 606.990899411263,
+    "single_it": 816.2510007217456,
+    "ratio": 0.7436326557327946,
+    "single_it_basis": "interpolated_across_baseline_gap",
+    "ele_kv_share": 0.0413,
+    "kv_peak_measured": 0.2422,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l0.200_no512_20260730-104041.ndjson"
+   },
+   {
+    "eta": 0.4,
+    "n": 2,
+    "med_len": 49921.0,
+    "med_it": 1223.5139575186186,
+    "single_it": 1602.1315110689698,
+    "ratio": 0.7636788547416241,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.0788,
+    "kv_peak_measured": 0.2398,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l0.400_no512_20260730-105204.ndjson"
+   },
+   {
+    "eta": 0.5,
+    "n": 2,
+    "med_len": 65359.0,
+    "med_it": 1564.2752125463448,
+    "single_it": 2129.095163484243,
+    "ratio": 0.7347136189001642,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.1032,
+    "kv_peak_measured": 0.2405,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l0.500_no512_20260730-111342.ndjson"
+   },
+   {
+    "eta": 0.6,
+    "n": 2,
+    "med_len": 78431.0,
+    "med_it": 1908.3581663940568,
+    "single_it": 2600.8669495593986,
+    "ratio": 0.7337392505669478,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.1238,
+    "kv_peak_measured": 0.2407,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l0.600_no512_20260730-114207.ndjson"
+   },
+   {
+    "eta": 0.8,
+    "n": 2,
+    "med_len": 104575.0,
+    "med_it": 2655.6664713092614,
+    "single_it": 3567.43953117681,
+    "ratio": 0.7444180757937676,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.1651,
+    "kv_peak_measured": 0.2446,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l0.800_no512_20260730-121515.ndjson"
+   },
+   {
+    "eta": 1.0,
+    "n": 2,
+    "med_len": 130718.5,
+    "med_it": 3497.3517535855062,
+    "single_it": 4475.322433180001,
+    "ratio": 0.7814748112127455,
+    "single_it_basis": "clamped_at_baseline_max",
+    "ele_kv_share": 0.2062,
+    "kv_peak_measured": 0.2388,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.001_l1.000_no512_20260517-185832.ndjson"
+   }
+  ],
+  "p_ele=0.005": [
+   {
+    "eta": 0.1,
+    "n": 6,
+    "med_len": 13009.0,
+    "med_it": 396.5322837035055,
+    "single_it": 402.2228480047877,
+    "ratio": 0.9858522102125475,
+    "single_it_basis": "interpolated_across_baseline_gap",
+    "ele_kv_share": 0.0611,
+    "kv_peak_measured": 0.2435,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l0.100_no512_20260730-071312.ndjson"
+   },
+   {
+    "eta": 0.2,
+    "n": 6,
+    "med_len": 26155.0,
+    "med_it": 740.9377498764952,
+    "single_it": 816.6135058613585,
+    "ratio": 0.9073297766425734,
+    "single_it_basis": "interpolated_across_baseline_gap",
+    "ele_kv_share": 0.1236,
+    "kv_peak_measured": 0.2401,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l0.200_no512_20260730-072044.ndjson"
+   },
+   {
+    "eta": 0.4,
+    "n": 6,
+    "med_len": 51957.0,
+    "med_it": 1618.5538875810162,
+    "single_it": 1671.6287254955469,
+    "ratio": 0.9682496255866883,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.2369,
+    "kv_peak_measured": 0.2456,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l0.400_no512_20260730-073403.ndjson"
+   },
+   {
+    "eta": 0.5,
+    "n": 6,
+    "med_len": 65385.5,
+    "med_it": 2157.526939876014,
+    "single_it": 2129.999719565925,
+    "ratio": 1.0129235793118785,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.3091,
+    "kv_peak_measured": 0.3067,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l0.500_no512_20260730-080158.ndjson"
+   },
+   {
+    "eta": 0.6,
+    "n": 6,
+    "med_len": 78451.0,
+    "med_it": 2831.2575381549977,
+    "single_it": 2601.5943707428373,
+    "ratio": 1.0882778537634152,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.3707,
+    "kv_peak_measured": 0.3679,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l0.600_no512_20260730-084007.ndjson"
+   },
+   {
+    "eta": 0.8,
+    "n": 6,
+    "med_len": 104616.5,
+    "med_it": 4354.322425965511,
+    "single_it": 3569.0479469903908,
+    "ratio": 1.2200235162537687,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.4945,
+    "kv_peak_measured": 0.4904,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l0.800_no512_20260730-092840.ndjson"
+   },
+   {
+    "eta": 1.0,
+    "n": 6,
+    "med_len": 130773.5,
+    "med_it": 6121.371439766488,
+    "single_it": 4475.322433180001,
+    "ratio": 1.3678056790685502,
+    "single_it_basis": "clamped_at_baseline_max",
+    "ele_kv_share": 0.6176,
+    "kv_peak_measured": 0.6122,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.005_l1.000_no512_20260517-190437.ndjson"
+   }
+  ],
+  "p_ele=0.01": [
+   {
+    "eta": 0.2,
+    "n": 11,
+    "med_len": 26153,
+    "med_it": 851.5684932939475,
+    "single_it": 816.5504614892519,
+    "ratio": 1.0428853248589542,
+    "single_it_basis": "interpolated_across_baseline_gap",
+    "ele_kv_share": 0.2249,
+    "kv_peak_measured": 0.239,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.010_l0.200_no512_20260517-200307.ndjson"
+   },
+   {
+    "eta": 0.4,
+    "n": 11,
+    "med_len": 52303,
+    "med_it": 2104.1116490809945,
+    "single_it": 1683.4391558450536,
+    "ratio": 1.2498887422068852,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.452,
+    "kv_peak_measured": 0.4491,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.010_l0.400_no512_20260517-200848.ndjson"
+   },
+   {
+    "eta": 0.6,
+    "n": 11,
+    "med_len": 78431,
+    "med_it": 4271.540097100078,
+    "single_it": 2600.8669495593986,
+    "ratio": 1.6423524078475837,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.6568,
+    "kv_peak_measured": 0.6733,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.010_l0.600_no512_20260517-202020.ndjson"
+   },
+   {
+    "eta": 0.8,
+    "n": 11,
+    "med_len": 104606,
+    "med_it": 6921.874957061955,
+    "single_it": 3568.640998411051,
+    "ratio": 1.9396389158068694,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 0.9065,
+    "kv_peak_measured": 0.8978,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.010_l0.800_no512_20260517-204724.ndjson"
+   },
+   {
+    "eta": 1.0,
+    "n": 11,
+    "med_len": 130757,
+    "med_it": 10438.582236905,
+    "single_it": 4475.322433180001,
+    "ratio": 2.3324760154739788,
+    "single_it_basis": "clamped_at_baseline_max",
+    "ele_kv_share": 1.1325,
+    "kv_peak_measured": 1.0,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.010_l1.000_no512_20260517-210028.ndjson"
+   }
+  ],
+  "p_ele=0.02": [
+   {
+    "eta": 0.6,
+    "n": 21,
+    "med_len": 78479,
+    "med_it": 6935.560566166998,
+    "single_it": 2602.6127603996515,
+    "ratio": 2.6648453706582105,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 1.2768,
+    "kv_peak_measured": 1.0,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.020_l0.600_no512_20260730-005810.ndjson"
+   },
+   {
+    "eta": 0.8,
+    "n": 21,
+    "med_len": 104638,
+    "med_it": 10787.984538482007,
+    "single_it": 3569.8812226528485,
+    "ratio": 3.0219449515648718,
+    "single_it_basis": "interpolated",
+    "ele_kv_share": 1.7326,
+    "kv_peak_measured": 1.0,
+    "kv_capacity_tokens": 1266720,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.020_l0.800_no512_20260730-030928.ndjson"
+   },
+   {
+    "eta": 1.0,
+    "n": 21,
+    "med_len": 130798,
+    "med_it": 16225.598917574971,
+    "single_it": 4475.322433180001,
+    "ratio": 3.625570930326388,
+    "single_it_basis": "clamped_at_baseline_max",
+    "ele_kv_share": 2.1238,
+    "kv_peak_measured": 1.0,
+    "kv_capacity_tokens": 1267776,
+    "src": "<path>/requests_wildchat_vllm_Qwen--Qwen2.5-72B-Instruct_a-burst_n1000_p0.020_l1.000_no512_20260517-190022.ndjson"
+   }
+  ]
+ },
+ "single_points": [
+  [
+   1000,
+   29.824
+  ],
+  [
+   2000,
+   59.554
+  ],
+  [
+   3000,
+   89.557
+  ],
+  [
+   4000,
+   119.633
+  ],
+  [
+   5000,
+   149.742
+  ],
+  [
+   5000,
+   149.762
+  ],
+  [
+   36000,
+   1126.949
+  ],
+  [
+   67000,
+   2185.109
+  ],
+  [
+   98000,
+   3312.612
+  ],
+  [
+   128000,
+   4475.322
+  ]
+ ]
+}
